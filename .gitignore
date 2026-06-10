@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/data/
+node_modules/
+frontend/dist/
+frontend/.npm-cache/
+frontend/.env.development.local
+.DS_Store
+locator_agent/failure_screenshots/
